@@ -226,7 +226,7 @@ const Cadru = {
       <thead><tr><th>${tb.antetRand || ""}</th>${tb.coloane.map(k => `<th${this.attrFormula(k, null, tb)}>${k.t}</th>`).join("")}</tr></thead><tbody>
       ${tb.randuri.map(r => `<tr><td${r.f ? this.attrFormula({ t: r.et, f: r.f }) : ""}><b>${r.et}</b></td>${tb.coloane.map(k => {
         if (!k.intrare) return `<td class="calc" data-t="${tb.id}" data-r="${r.k}" data-c="${k.k}"${this.attrFormula(k, r, tb)}></td>`;
-        const v = this.D.t[tb.id][r.k][k.k] ?? "", ro = MOD.eval && !k.manualEval;
+        const v = this.D.t[tb.id][r.k][k.k] ?? "", ro = MOD.eval && !k.manualEval && !r.manualEval;
         if (k.tip === "select") return `<td><select data-t="${tb.id}" data-r="${r.k}" data-c="${k.k}"${ro ? " disabled" : ""}><option value=""></option>${k.optiuni.map(o => `<option${o === v ? " selected" : ""}>${o}</option>`).join("")}</select></td>`;
         return `<td><input inputmode="decimal" data-t="${tb.id}" data-r="${r.k}" data-c="${k.k}" value="${esc(String(v).replace(".", ","))}"${ro ? " readonly" : ""}></td>`;
       }).join("")}</tr>`).join("")}</tbody></table></div></div>`).join("");

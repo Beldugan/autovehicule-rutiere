@@ -716,7 +716,7 @@ Cadru.porneste({
       randuri: MD.TINTE.map((t, i) => ({ k: "p" + (i + 1), et: `${i + 1} (≈ ${t > 0 ? "+" : ""}${t} kPa)` })),
       coloane: [{ k: "prel", t: "p manometru (relativă) [kPa]", intrare: true }, { k: "pabs", t: "p<sub>abs</sub> [kPa]" }, { k: "u", t: "U [V]", intrare: true }, { k: "ureg", t: "U regresie [V]" }, { k: "ab", t: "Abatere [mV]" }] },
     { id: "t52", titlu: "Tabelul 5.2. Rezultatele calibrării", antetRand: "Mărime", nota: "a, b și eroarea de liniaritate din regresie (rezultatele de mai jos); p<sub>atm</sub> de la BMP280; timpul de răspuns din înregistrarea eliberării (90 % → 10 %).",
-      randuri: [{ k: "a", et: "a [V/kPa]" }, { k: "b", et: "b [V]" }, { k: "elin", et: "Eroare de liniaritate [%]" }, { k: "patm", et: "p<sub>atm</sub> (BMP280) [kPa]" }, { k: "tr", et: "Timp de răspuns la eliberare [ms]" }],
+      randuri: [{ k: "a", et: "a [V/kPa]", manualEval: true }, { k: "b", et: "b [V]", manualEval: true }, { k: "elin", et: "Eroare de liniaritate [%]", manualEval: true }, { k: "patm", et: "p<sub>atm</sub> (BMP280) [kPa]" }, { k: "tr", et: "Timp de răspuns la eliberare [ms]" }],
       coloane: [{ k: "v", t: "Valoare", intrare: true }] },
     { id: "t53", titlu: "Tabelul 5.3. Verificarea calibrării în program și densitatea aerului", antetRand: "Regim", nota: "p etalon = p<sub>atm</sub> + p<sub>rel</sub>; p program și ρ de pe OLED (cu A, B din calibrarea voastră); T de la BMP280; ρ calculat = p<sub>etalon</sub>/(R<sub>a</sub>·T).",
       randuri: Object.keys(MD.PG).map(k => ({ k, et: MD.PG[k].et })),
