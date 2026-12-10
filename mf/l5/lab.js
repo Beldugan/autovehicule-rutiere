@@ -434,7 +434,7 @@ Cadru.porneste({
     { id: "t52b", titlu: "Tabelul 5.2b. Punctele critice", antetRand: "Punct", randuri: [{ k: "sus1", et: "Firul începe să oscileze (debit crescător)" }, { k: "sus2", et: "Colorantul se amestecă în toată secțiunea (crescător)" }, { k: "jos", et: "Firul redevine linie (debit descrescător)" }],
       coloane: [{ k: "V", t: "V [L]", intrare: true }, { k: "t", t: "t [s]", intrare: true }, { k: "Q", t: "Q [L/s]" }, { k: "v", t: "v [m/s]" }, { k: "Re", t: "Re" }] },
     { id: "t53", titlu: "Tabelul 5.3. Numărul Reynolds în sistemele autovehiculului", antetRand: "Curgere", randuri: MD.AUTO.map(x => ({ k: x.k, et: x.et })),
-      coloane: [{ k: "d", t: "d [mm]" }, { k: "v", t: "v [m/s]" }, { k: "nu", t: "ν [mm²/s]" }, { k: "Re", t: "Re", intrare: true }, { k: "reg", t: "Regim", intrare: true, tip: "select", optiuni: ["laminar", "tranziție", "turbulent"] }] }
+      coloane: [{ k: "d", t: "d [mm]" }, { k: "v", t: "v [m/s]" }, { k: "nu", t: "ν [mm²/s]" }, { k: "Re", t: "Re", intrare: true, manualEval: true }, { k: "reg", t: "Regim", intrare: true, tip: "select", optiuni: ["laminar", "tranziție", "turbulent"], manualEval: true }] }
   ],
   inaltimeGrafic: 260,
   calculeaza: calculeazaMF5,
